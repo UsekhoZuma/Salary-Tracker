@@ -1,0 +1,7 @@
+T:\ModuleTest1\ModuleTest1\bin\Debug\ModuleTest1.exe.config
+T:\ModuleTest1\ModuleTest1\bin\Debug\ModuleTest1.exe
+T:\ModuleTest1\ModuleTest1\bin\Debug\ModuleTest1.pdb
+T:\ModuleTest1\ModuleTest1\obj\Debug\ModuleTest1.csprojAssemblyReference.cache
+T:\ModuleTest1\ModuleTest1\obj\Debug\ModuleTest1.csproj.CoreCompileInputs.cache
+T:\ModuleTest1\ModuleTest1\obj\Debug\ModuleTest1.exe
+T:\ModuleTest1\ModuleTest1\obj\Debug\ModuleTest1.pdb
